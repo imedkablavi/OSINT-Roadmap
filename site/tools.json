@@ -15,6 +15,7 @@
   {"name":"Sherlock","url":"https://github.com/sherlock-project/sherlock","category":"Identity & Usernames","input":["Username"],"cost":"Free","level":"Intermediate","note":"CLI username checks across supported sites."},
   {"name":"Maigret","url":"https://github.com/soxoj/maigret","category":"Identity & Usernames","input":["Username"],"cost":"Free","level":"Intermediate","note":"Username enumeration with reporting."},
   {"name":"Epieos","url":"https://epieos.com/","category":"Identity & Usernames","input":["Email","Phone"],"cost":"Freemium","level":"Intermediate","note":"Public account clues; use with privacy minimization."},
+  {"name":"UserSearch","url":"https://usersearch.com/","category":"Identity & Usernames","input":["Username","Email","Phone"],"cost":"Freemium","level":"Intermediate","note":"Identifier-based leads with integrated premium data sources. Some username checks need no account; full access requires an account and premium data is paid. Queries share identifiers with a third party; minimize collection and corroborate against original public sources."},
   {"name":"GitHub Search","url":"https://github.com/search","category":"Identity & Usernames","input":["Username","Organization","Keyword"],"cost":"Free","level":"Beginner","note":"Public profiles, repositories, commits and code references."},
 
   {"name":"Google Lens","url":"https://lens.google/","category":"Image & Video","input":["Image"],"cost":"Free","level":"Beginner","note":"Visual matches, objects and text discovery."},

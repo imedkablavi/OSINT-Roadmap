@@ -67,6 +67,7 @@ Internet Archive · Archive.today · changedetection.io · GDELT · Hunchly · S
 | [Sherlock](https://github.com/sherlock-project/sherlock) | Username | مجاني | متوسط | فحص CLI عبر مواقع متعددة | النتيجة تثبت وجود handle فقط |
 | [Maigret](https://github.com/soxoj/maigret) | Username | مجاني | متوسط | Username enumeration وتقارير | تغييرات المنصات تكسر بعض الفحوصات |
 | [Epieos](https://epieos.com/) | Email / Phone ضمن القانون | Freemium | متوسط | قرائن حسابات عامة وعمليات pivot | النتائج قد تكون حساسة؛ اجمع الحد الأدنى وتحقق مستقلاً |
+| [UserSearch](https://usersearch.com/) | اسم مستخدم / بريد إلكتروني / هاتف ضمن القانون | Freemium | متوسط | البحث عن قرائن مرتبطة بالمعرّفات عبر مصادر بيانات مدفوعة مدمجة | بعض عمليات البحث باسم المستخدم لا تحتاج إلى حساب؛ الوصول الكامل يتطلب حسابًا والبيانات المميزة مدفوعة؛ تُرسل المعرّفات إلى جهة خارجية، لذا قلّل البيانات وتحقق من المصادر العامة الأصلية |
 | [GitHub Search](https://github.com/search) | Username، Code، Organization | مجاني | مبتدئ | Profiles وRepositories وCommits عامة | هوية GitHub لا تثبت الهوية الواقعية وحدها |
 
 # 3. التحقق من الصور والفيديو

@@ -67,6 +67,7 @@ Use identity tools only for a legitimate research question. A matching username,
 | [Sherlock](https://github.com/sherlock-project/sherlock) | username | Free | Intermediate | command-line username checks | a hit only shows a matching handle exists |
 | [Maigret](https://github.com/soxoj/maigret) | username | Free | Intermediate | broader username enumeration and reports | site checks can break when platforms change |
 | [Epieos](https://epieos.com/) | email / phone where lawful | Freemium | Intermediate | discovering public account clues and pivots | results can be sensitive; minimize collection and verify independently |
+| [UserSearch](https://usersearch.com/) | username / email / phone where lawful | Freemium | Intermediate | investigating identifier-based leads with integrated premium data sources | some username checks need no account; full access requires an account and premium data is paid; queries share identifiers with a third party, so minimize collection and corroborate against original public sources |
 | [GitHub Search](https://github.com/search) | username, code, organization | Free | Beginner | public profiles, repositories, commits and code references | GitHub identity does not automatically map to a real-world identity |
 
 # 3. Image & video verification

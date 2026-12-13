@@ -62,6 +62,7 @@ Aynı username, avatar veya display name iki hesabın aynı kişiye ait olduğun
 | [Sherlock](https://github.com/sherlock-project/sherlock) | username | Ücretsiz | Orta | komut satırıyla çoklu site kontrolü | hit yalnızca aynı handle’ın bulunduğunu gösterir |
 | [Maigret](https://github.com/soxoj/maigret) | username | Ücretsiz | Orta | geniş username enumeration ve rapor | platform değişiklikleri kontrolleri bozabilir |
 | [Epieos](https://epieos.com/) | email / telefon, hukuka uygun kapsamda | Freemium | Orta | kamuya açık hesap ipuçları ve pivot | hassas bilgi üretebilir; minimum toplama uygulanmalı |
+| [UserSearch](https://usersearch.com/) | kullanıcı adı / e-posta / telefon, hukuka uygun kapsamda | Freemium | Orta | entegre premium veri kaynaklarıyla tanımlayıcılara bağlı araştırma ipuçları | bazı kullanıcı adı sorguları hesap gerektirmez; tam erişim için hesap gerekir ve premium veriler ücretlidir; tanımlayıcılar üçüncü tarafla paylaşılır, bu yüzden veri toplamayı sınırlayın ve asıl açık kaynaklardan doğrulayın |
 | [GitHub Search](https://github.com/search) | username, code, organization | Ücretsiz | Başlangıç | açık profiller, repo, commit ve kod referansları | GitHub kimliği gerçek dünya kimliği değildir |
 
 # 3. Görsel ve video doğrulama
