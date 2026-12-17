@@ -100,6 +100,7 @@ Bu bölüm **pasif açık kayıtlar ve önceden gözlemlenmiş veri** içindir. 
 | [crt.sh](https://crt.sh/) | domain / organization | Ücretsiz | Orta | Certificate Transparency geçmişi | sertifika verilmesi güncel sahiplik kanıtı değildir |
 | [SecurityTrails](https://securitytrails.com/) | domain / IP | Freemium | Orta | DNS geçmişi ve altyapı bağlamı | derinlik plana ve kapsama bağlıdır |
 | [DNSDumpster](https://dnsdumpster.com/) | domain | Ücretsiz | Başlangıç | görsel DNS discovery | bulunan ilişkiler attribution değildir |
+| [NetAPI](https://netapi.com/lookup-ip/) | domain / IP | Freemium | Başlangıç | reverse IP ve domain lookup (kayıt şirketi, tarihler, DNS sağlayıcı), yeni kayıtlı ve silinen domainlerin [günlük listeleri](https://netapi.com/lists-all-domains/) | adresteki domainler son taramaya göredir, onları kimin kontrol ettiğini göstermez |
 | [BuiltWith](https://builtwith.com/) | domain | Freemium | Başlangıç | web teknoloji sinyalleri | tespit eski veya eksik olabilir |
 | [Wappalyzer](https://www.wappalyzer.com/) | sayfa / domain | Freemium | Başlangıç | web teknolojilerini belirleme | client-side tespit yanılabilir |
 | [RIPEstat](https://stat.ripe.net/) | IP / ASN | Ücretsiz | Orta | routing, allocation, ASN bağlamı | tahsis kaydı belirli andaki operatörü kanıtlamaz |

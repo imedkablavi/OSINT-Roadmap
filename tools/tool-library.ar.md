@@ -105,6 +105,7 @@ Internet Archive · Archive.today · changedetection.io · GDELT · Hunchly · S
 | [crt.sh](https://crt.sh/) | Domain / Organization | مجاني | متوسط | Certificate Transparency history | إصدار شهادة لا يثبت الملكية الحالية |
 | [SecurityTrails](https://securitytrails.com/) | Domain / IP | Freemium | متوسط | DNS history والسياق البنيوي | العمق حسب التغطية والخطة |
 | [DNSDumpster](https://dnsdumpster.com/) | Domain | مجاني | مبتدئ | DNS discovery بصري | العلاقات المكتشفة Leads وليست Attribution |
+| [NetAPI](https://netapi.com/lookup-ip/) | Domain / IP | Freemium | مبتدئ | Reverse IP وDomain lookup (المسجل والتواريخ ومزود DNS)، مع [قوائم يومية](https://netapi.com/lists-all-domains/) بالنطاقات الجديدة والمحذوفة | النطاقات على العنوان حسب آخر زحف، ولا تثبت من يتحكم بها |
 | [BuiltWith](https://builtwith.com/) | Domain | Freemium | مبتدئ | Technologies المستخدمة بالموقع | الكشف قد يكون ناقصاً أو قديماً |
 | [Wappalyzer](https://www.wappalyzer.com/) | Webpage / Domain | Freemium | مبتدئ | Technologies في صفحات الويب | Client-side detection ليس دائماً صحيحاً |
 | [RIPEstat](https://stat.ripe.net/) | IP / ASN | مجاني | متوسط | Routing وAllocation وASN context | الـallocation لا يثبت المشغل الفعلي في وقت محدد |

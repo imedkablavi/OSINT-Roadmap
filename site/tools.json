@@ -39,6 +39,7 @@
   {"name":"crt.sh","url":"https://crt.sh/","category":"Domains & Infrastructure","input":["Domain","Organization"],"cost":"Free","level":"Intermediate","note":"Certificate Transparency history."},
   {"name":"SecurityTrails","url":"https://securitytrails.com/","category":"Domains & Infrastructure","input":["Domain","IP"],"cost":"Freemium","level":"Intermediate","note":"DNS history and infrastructure context."},
   {"name":"DNSDumpster","url":"https://dnsdumpster.com/","category":"Domains & Infrastructure","input":["Domain"],"cost":"Free","level":"Beginner","note":"Visual DNS discovery."},
+  {"name":"NetAPI","url":"https://netapi.com/lookup-ip/","category":"Domains & Infrastructure","input":["Domain","IP"],"cost":"Freemium","level":"Beginner","note":"Reverse IP and domain lookup, plus daily lists of new and deleted domains."},
   {"name":"BuiltWith","url":"https://builtwith.com/","category":"Domains & Infrastructure","input":["Domain","URL"],"cost":"Freemium","level":"Beginner","note":"Website technology signals."},
   {"name":"Wappalyzer","url":"https://www.wappalyzer.com/","category":"Domains & Infrastructure","input":["Domain","URL"],"cost":"Freemium","level":"Beginner","note":"Identify technologies used by a website."},
   {"name":"RIPEstat","url":"https://stat.ripe.net/","category":"Domains & Infrastructure","input":["IP","ASN"],"cost":"Free","level":"Intermediate","note":"Routing, allocation and ASN context."},

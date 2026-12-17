@@ -105,6 +105,7 @@ These resources are primarily for **passive observation of public records and al
 | [crt.sh](https://crt.sh/) | domain / organization | Free | Intermediate | Certificate Transparency history | certificate issuance does not prove current ownership |
 | [SecurityTrails](https://securitytrails.com/) | domain / IP | Freemium | Intermediate | DNS history and infrastructure context | depth depends on coverage and plan |
 | [DNSDumpster](https://dnsdumpster.com/) | domain | Free | Beginner | visual DNS and host discovery | discovered relationships are leads, not attribution |
+| [NetAPI](https://netapi.com/lookup-ip/) | domain / IP | Freemium | Beginner | reverse IP and domain lookup (registrar, dates, DNS provider), plus [daily lists](https://netapi.com/lists-all-domains/) of newly registered and deleted domains | an address shows the domains seen on it at their last crawl, not who controls them |
 | [BuiltWith](https://builtwith.com/) | domain | Freemium | Beginner | website technology signals | detection can be stale or incomplete |
 | [Wappalyzer](https://www.wappalyzer.com/) | webpage / domain | Freemium | Beginner | technologies used by a website | client-side detection can be wrong |
 | [RIPEstat](https://stat.ripe.net/) | IP / ASN | Free | Intermediate | routing, allocation and ASN context | allocation does not prove who operated a host at a specific moment |
