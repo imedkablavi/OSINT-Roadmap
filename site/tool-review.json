@@ -2,6 +2,7 @@
   "catalog_reviewed": "2026-08-23",
   "stale_after_days": 120,
   "overrides": {
+    "NetAPI": "2026-12-17",
     "Common Crawl URL Index": "2026-08-24",
     "Bellingcat Auto Archiver": "2026-08-24",
     "Browsertrix": "2026-08-24",
